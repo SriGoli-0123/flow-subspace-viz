@@ -1,0 +1,11 @@
+diffusers>=0.35,<1
+transformers>=4.51,<5
+accelerate>=1.2
+sentencepiece
+protobuf
+numpy
+pillow
+plotly
+gradio>=5,<7
+pytest
+imageio[ffmpeg]
